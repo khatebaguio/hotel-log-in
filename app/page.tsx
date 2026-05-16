@@ -42,7 +42,7 @@ export default function AuthPage() {
                 onClick={() => setIsSignUp(false)}
                 className="rounded-full border-2 border-white px-12 py-2.5 text-xs font-bold uppercase tracking-wider transition-all duration-200 hover:bg-white hover:text-teal-600 active:scale-95"
               >
-                Sign Up
+                Sign In
               </button>
             </>
           ) : (
